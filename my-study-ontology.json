@@ -1,0 +1,155 @@
+{
+  "concepts": {
+    "probability": {
+      "label": "確率",
+      "level": "beginner",
+      "prerequisites": [],
+      "relatedConcepts": ["random-variable", "event", "sample-space"],
+      "synonyms": ["起こりやすさ", "発生確率"],
+      "description": "ある事象が起こる可能性を数で表したもの",
+      "explanations": {
+        "beginner": "サイコロを振って「1が出る確率」は、全部で6通りのうち1通りなので 1/6 になります。このように、起こりうる全体の中で目的の結果がどれくらいあるかを割合で表したものが確率です。",
+        "intermediate": "確率は、標本空間Ωに対する事象Aの測度として定義され、有限集合の場合は P(A) = |A| / |Ω| で与えられる。確率の値は0以上1以下である。",
+        "advanced": "確率は測度論に基づき、可測空間 (Ω, F) 上の確率測度 P として定義される。P(Ω)=1 を満たし、可算加法性を持つことが要請される。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "確率が高い事象は必ず起こる",
+          "correct": "確率が高くても起こらないことはあり、確率が低くても起こることはある",
+          "hint": "確率は「長期的な傾向」を表す指標だと考える"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "prob-ex1",
+          "question": "公平なサイコロを1回振ったとき、偶数が出る確率を求めよ。",
+          "type": "short-answer",
+          "answer": "1/2",
+          "hints": ["偶数は何種類あるか考える", "全体は6通り"]
+        }
+      ]
+    },
+    "information-analysis": {
+      "label": "情報解析",
+      "level": "beginner",
+      "prerequisites": [],
+      "relatedConcepts": ["entropy", "probability", "random-variable", "mutual-information"],
+      "synonyms": ["情報処理", "データ解析", "情報理論的解析"],
+      "description": "データや信号に含まれる情報の量や構造を数理的に調べる手法",
+      "explanations": {
+        "beginner": "情報解析とは、たくさんのデータの中から「意味のある特徴」や「規則性」を見つけることです。たとえば、文章の中でよく出てくる文字を数えたり、サイコロの出目がどれくらい予測できるかを考えるのも情報解析の一種です。",
+        "intermediate": "情報解析では、確率分布を用いてデータの不確実性や依存関係を評価する。代表的な指標としてエントロピーや相互情報量があり、これらを用いて情報量や冗長性を定量化する。",
+        "advanced": "情報解析は情報理論に基づき、確率空間上の確率変数に対して定義されるエントロピー、条件付きエントロピー、相互情報量などを用いる。通信、機械学習、統計推定において理論的限界や最適性を議論する基盤となる。"
+      },
+      "misconceptions": [
+        {
+          "wrong": "情報量はデータの大きさ（文字数やビット数）と同じである",
+          "correct": "情報量はデータの量ではなく、不確実性や予測困難さを表す指標である",
+          "hint": "「驚きがどれくらいあるか」を数値化していると考える"
+        }
+      ],
+      "exercises": [
+        {
+          "id": "info-ex1",
+          "question": "表が出る確率が1/2のコインと、必ず表が出るコインでは、どちらの方が情報量が大きいか。",
+          "type": "short-answer",
+          "answer": "表が出る確率が1/2のコイン",
+          "hints": ["結果が予測しにくい方を考える", "不確実性が大きい方が情報量は大きい"]
+        }
+      ]
+    },
+    "mathematical-statistics": {
+        "label": "数理統計",
+        "level": "beginner",
+        "prerequisites": ["probability"],
+        "relatedConcepts": ["random-variable", "probability-distribution", "estimation", "hypothesis-testing"],
+        "synonyms": ["統計的推測", "統計数学"],
+        "description": "確率論を基礎として、データから母集団の性質を推測する学問",
+        "explanations": {
+        "beginner": "数理統計は、限られたデータから全体の特徴を推測するための考え方です。たとえば、クラスの一部のテスト結果から、クラス全体の平均点を予想するような場面で使われます。",
+        "intermediate": "数理統計では、確率変数とその分布を仮定し、標本から母数を推定する。点推定、区間推定、仮説検定が主要なテーマであり、確率論に基づいた理論的裏付けを持つ。",
+        "advanced": "数理統計は測度論的確率論を基盤とし、統計モデル、尤度関数、一致性・不偏性・有効性などの推定量の性質を解析する。また、漸近理論や情報量規準とも深く関係する。"
+        },
+        "misconceptions": [
+        {
+            "wrong": "統計は単なる平均やグラフの計算である",
+            "correct": "数理統計は確率モデルに基づいて推測の正当性を理論的に評価する学問である",
+            "hint": "『なぜその推測が正しいと言えるのか』を考える"
+        }
+        ],
+        "exercises": [
+        {
+            "id": "math-ex1",
+            "question": "母集団から無作為に抽出した標本を用いて、母平均を推定することを何というか。",
+            "type": "short-answer",
+            "answer": "推定",
+            "hints": ["母集団ではなく標本に注目する", "推測という言葉が関係する"]
+        }
+        ]
+    },
+    "normal-distribution": {
+    "label": "正規分布",
+    "level": "beginner",
+    "prerequisites": ["probability", "random-variable"],
+    "relatedConcepts": ["mean", "variance", "standard-deviation", "central-limit-theorem"],
+    "synonyms": ["ガウス分布"],
+    "description": "平均値の周りに左右対称に広がる連続確率分布",
+    "explanations": {
+      "beginner": "正規分布は山の形をした分布で、多くのデータが平均の近くに集まり、そこから離れるほど少なくなります。身長やテストの点数など、自然にばらつく量は正規分布に近い形になることがよくあります。",
+      "intermediate": "正規分布は平均μ、分散σ²をパラメータに持つ連続確率分布であり、確率密度関数は左右対称な釣鐘型の曲線を描き、平均との差は標準偏差によって尺度化されます。",
+      "advanced": "正規分布の確率密度関数は f(x) = (1 / √(2πσ²)) exp(−(x−μ)² / (2σ²)) で定義され、中心極限定理により独立同分布な確率変数の和の極限分布として現れます。"
+    },
+    "misconceptions": [
+      {
+        "wrong": "データは必ず正規分布に従う",
+        "correct": "正規分布は近似として用いられることが多いが、必ずしも全てのデータに当てはまるわけではない",
+        "hint": "分布の形をヒストグラムなどで確認する"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "distri-ex1",
+        "question": "平均μ、標準偏差σの正規分布で、値が平均付近に多く集まる理由を一言で説明せよ。",
+        "type": "short-answer",
+        "answer": "確率密度が平均で最大になるから",
+        "hints": ["山の形を思い出す", "どこが一番高いか考える"]
+      }
+    ]
+  },
+  "standard-normal-distribution": {
+    "label": "標準正規分布",
+    "level": "beginner",
+    "prerequisites": ["normal-distribution"],
+    "relatedConcepts": ["z-score", "mean", "variance", "normal-distribution-table"],
+    "synonyms": ["Z分布"],
+    "description": "平均0、分散1に正規化された正規分布",
+    "explanations": {
+      "beginner": "標準正規分布は、正規分布の中でも平均を0、ばらつきを1にそろえた特別な分布です。いろいろなデータを同じ基準で比べるために使われます。",
+      "intermediate": "標準正規分布は平均0、分散1を持つ正規分布であり、任意の正規分布は変数変換 Z = (X−μ)/σ によって標準正規分布に変換できる。",
+      "advanced": "標準正規分布は確率密度関数 φ(z) = (1/√(2π)) exp(−z²/2) を持ち、正規分布の累積分布関数の評価や漸近理論において基本的役割を果たす。"
+    },
+    "misconceptions": [
+      {
+        "wrong": "標準正規分布は特別なデータにしか使えない",
+        "correct": "任意の正規分布は標準化によって標準正規分布として扱える",
+        "hint": "平均との差を標準偏差で割ることを思い出す"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "standard-distri-ex1",
+        "question": "平均μ、標準偏差σの正規分布に従う確率変数Xを標準化した変数Zを表せ。",
+        "type": "short-answer",
+        "answer": "Z = (X − μ) / σ",
+        "hints": ["平均との差を考える", "ばらつきで割る"]
+      }
+    ]
+  }
+  },
+  "relations": [],
+  "learnerLevels": {
+    "beginner": { "description": "初学者" },
+    "intermediate": { "description": "基礎理解済み" },
+    "advanced": { "description": "応用段階" }
+  }
+}

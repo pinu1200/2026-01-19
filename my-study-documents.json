@@ -1,0 +1,58 @@
+{
+  "documents": [
+    {
+      "id": "custom001",
+      "title": "情報解析基礎",
+      "content": "情報解析基礎とは、データを数値や記号として扱い、統計学や確率論、数学的手法を用いてその特徴や傾向、関係性を明らかにするための基礎的な考え方と方法を学ぶ分野です。データの整理、可視化、解析結果の解釈を通して、客観的に情報を理解する力を養います。",
+      "subject": "your-subject",
+      "level": "beginner",
+      "concepts": ["information-analysis", "data" , "statistics" , "probability-theory"],
+      "estimatedReadingTime": 7
+    },
+    {
+      "id": "custom002",
+      "title": "確率論",
+      "content": "確率論とは、偶然に起こる現象を数学的に扱い、その起こりやすさや法則性を明らかにする分野です。事象の確率や期待値、分布などを用いて、不確実な結果を理論的に分析し、統計学や情報科学など多くの分野の基礎となっています。",
+      "subject": "your-subject",
+      "level": "beginner",
+      "concepts": ["statistics" , "probability-theory" , "information-science"],
+      "estimatedReadingTime": 7
+    },
+    {
+        "id": "custom003",
+        "title": "数理統計",
+        "content": "数理統計とは、確率論を基礎として、データから母集団の性質を推測する方法を数学的に体系化した分野です。標本抽出、推定、検定、回帰分析などの理論を通して、不確実性を伴うデータを客観的に解析し、科学的判断や意思決定を支えます。自然科学や工学、経済学、情報科学など幅広い分野で応用されています。",
+        "subject": "your-subject",
+        "level": "beginner",
+        "concepts": ["statistics", "mathematical-statistics", "probability-theory", "data-analysis"],
+        "estimatedReadingTime": 7
+    },
+    {
+        "id": "custom004",
+        "title": "正規分布",
+        "content": "正規分布とは、平均値を中心として左右対称な釣鐘型の形をもつ確率分布です。多くの自然現象や測定誤差、統計データが近似的に正規分布に従うことから、数理統計において最も重要な分布の一つとされています。平均と分散という二つの指標によって分布の位置と広がりが決まり、推定や仮説検定など統計解析の基礎となります。",
+        "subject": "your-subject",
+        "level": "beginner",
+        "concepts": ["normal-distribution", "probability-theory", "mathematical-statistics", "data-analysis"],
+        "estimatedReadingTime": 7
+    },
+    {
+        "id": "custom005",
+        "title": "標準正規分布",
+        "content": "標準正規分布とは、平均が0、分散が1である正規分布のことです。任意の正規分布は、平均との差を標準偏差で割る標準化を行うことで標準正規分布に変換できます。この性質により、異なるデータ同士を共通の尺度で比較でき、確率計算や統計的推定、仮説検定において重要な役割を果たします。標準正規分布の確率は分布表や数値計算を用いて求められます。",
+        "subject": "your-subject",
+        "level": "beginner",
+        "concepts": ["standard-normal-distribution", "normal-distribution", "mathematical-statistics", "probability-theory"],
+        "estimatedReadingTime": 7
+    },
+    {
+        "id": "custom006",
+        "title": "情報解析",
+        "content": "情報解析とは、データや信号に含まれる情報を数学的・統計的手法によって抽出し、構造や特徴、規則性を明らかにする分野です。確率論や数理統計、線形代数などを基礎として、ノイズ除去、特徴量抽出、推定、分類などを行います。通信工学や画像・音声処理、機械学習、情報科学の基盤として重要な役割を担っています。",
+        "subject": "your-subject",
+        "level": "beginner",
+        "concepts": ["information-analysis", "statistics", "probability-theory", "signal-processing", "data-analysis"],
+        "estimatedReadingTime": 7
+    }
+  ]
+}
